@@ -97,6 +97,16 @@ ChurnGuard-Pro-Telecom-Retention/
 This project was developed as the Capstone Business Proposal (Final Project Assignment) for the **GCI World Spring 2026 Program** under the **Matsuo-Iwasawa Laboratory** (**The University of Tokyo**).
 *Disclaimer: The dataset provided by "Company A" is anonymized. All financial simulations are grounded in robust industry benchmarks and strict statistical boundaries.*
 
+---
+
+## 📚 References & Data Sources
+
+* **Macroeconomic Market Data Analysis:** [The World Bank Open Data (2025). *Mobile cellular subscriptions (per 100 people) - Middle East & North Africa*](https://data.worldbank.org/indicator/IT.CEL.SETS.P2). Used to establish the market saturation baseline.
+* **Telecommunications Dataset:** Anonymous "Company A" historical customer dataset, provided exclusively for the **GCI World Spring 2026 Program** (Matsuo-Iwasawa Lab, UTokyo).
+* **Strategic Frameworks:**
+  * Pareto Principle (80/20 Rule) applied to Customer Lifetime Value (LTV) concentration.
+  * Cost-Benefit Analysis (CBA) and Level Playing Field mathematical simulation for ROI validation.
+
 
 
 
