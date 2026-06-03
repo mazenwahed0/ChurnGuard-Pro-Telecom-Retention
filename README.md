@@ -1,4 +1,4 @@
-# 📉 ChurnGuard Pro: Telecom Retention & Profit Maximization
+# ChurnGuard Pro: Telecom Retention
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Machine_Learning-orange)
