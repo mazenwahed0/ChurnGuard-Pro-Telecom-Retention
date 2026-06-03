@@ -59,7 +59,7 @@ To isolate the model's pure mathematical value from biased marketing assumptions
 ChurnGuard-Pro-Telecom-Retention/
 ├── 📁 data/
 │   ├── 📊 Client.csv                 # Raw demographic and equipment data
-│   ├── 📊 Record.zip                 # Raw usage and billing data (Compressed due to size)
+│   ├── 📊 Record.rar                 # Raw usage and billing data (Compressed due to size)
 │   └── 📊 API_IT.CEL.SETS...csv      # External World Bank market saturation data
 ├── 📄 ChurnGuard_Engine.ipynb        # Main pipeline: EDA, Modeling, and ROI Simulation
 ├── 📄 ChurnGuard_Proposal.pdf        # Executive slides delivered to Matsuo Lab
@@ -82,7 +82,7 @@ ChurnGuard-Pro-Telecom-Retention/
    cd ChurnGuard-Pro-Telecom-Retention
 
 2. Extract the Data:
-   Navigate to the `data/` folder (or `input/` folder) and extract `Record.zip` so that `Record.csv ` is available for the notebook.
+   Navigate to the `data/` folder (or `input/` folder) and extract `Record.rar` so that `Record.csv ` is available for the notebook.
 
 3. Launch Jupyter Notebook to explore the engine:
    Open the Jupyter Notebook to explore the code, models, and financial simulation:
