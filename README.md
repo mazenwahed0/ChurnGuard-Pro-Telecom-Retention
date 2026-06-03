@@ -11,10 +11,22 @@
 
 By deploying a **Dual-AI Architecture** (Classification for churn prediction + Regression for Customer Lifetime Value), this project proves that intelligent targeting can generate massive financial returns without increasing baseline marketing budgets.
 
-### 🚀 Key Business Impact
+### ⚠️ The Business Challenge
+* **Market Saturation:** External World Bank data confirms that mobile cellular penetration has exceeded 100%. Acquiring net-new users is no longer mathematically viable; retention is survival.
+* **The Financial Bleeding:** Baseline analysis revealed the company is losing **$34.4 Million annually** to churn, representing a catastrophic ~49% of total potential revenue.
+
+### 🚀 Key Financial Impact
 * **286% Return on Investment (ROI):** Generated **$1.43 Million** in Net Extra Profit using a fixed $500K baseline budget.
 * **Value-Driven Targeting (Pareto Principle):** Identified that the Top 20% of churning customers (VIPs) control **42.2%** of the threatened Lifetime Value ($21.6M).
-* **Operational Efficiency:** Prevented ~4,600 wasted contacts (False Positives), directly saving **$69.5K** in operational costs using a 65% Precision threshold.
+* **Operational Efficiency:** Prevented ~4,600 wasted contacts (False Positives), directly saving **$69.5K** in operational costs using a mathematically optimized 65% Precision threshold.
+
+---
+
+## 💡 Key Behavioral Insights (EDA)
+Before modeling, exploratory data analysis uncovered the exact non-linear triggers driving customer defection:
+1. **The "One-Year Itch" (Hardware Decay):** Churn rates spike to **53.8%** exactly when a customer's handset device crosses the 1-year mark, aligning with contract expirations.
+2. **The "Bill Shock" Threshold:** While moderate overages are tolerated, customers experiencing billing shocks (>$30 in overage revenue) defect at a highly accelerated rate of **52.6%**.
+3. **The ASL Paradox:** Customers with enforced Account Spending Limits (ASL) actually churn *less* (40.9%) than unrestricted users (51.0%), as limits protect them from unexpected bill shocks.
 
 ---
 
@@ -43,7 +55,7 @@ To isolate the model's pure mathematical value from biased marketing assumptions
 
 ## 📂 Repository Structure
 
-```
+```text
 ChurnGuard-Pro-Telecom-Retention/
 ├── 📁 data/
 │   ├── 📊 Client.csv                 # Raw demographic and equipment data
@@ -59,15 +71,14 @@ ChurnGuard-Pro-Telecom-Retention/
 ## ⚙️ Core Technical Methodologies
 
 * **Target Leakage Prevention**: Strict dropping of future-dependent variables (e.g., total revenue) prior to predictive modeling.
-* **Robust Preprocessing**: Utilized TargetEncoder (applied exclusively within CV folds to prevent data leakage) instead of basic Label Encoding.
-* **Domain-Specific Feature Engineering**: Created business-centric ratios such as hardware_age_ratio, dropped_call_ratio, and overage_revenue_ratio.
+* **Robust Preprocessing**: Utilized `TargetEncoder` (applied exclusively within CV folds to prevent data leakage) instead of basic Label Encoding.
+* **Domain-Specific Feature Engineering**: Created business-centric ratios such as `hardware_age_ratio`, `dropped_call_ratio`, and `overage_revenue_ratio`.
 
 ---
 
 ## 💻 How to Run
-
 1. Clone the repository:
-   git clone [https://github.com/your-username/ChurnGuard-Pro-Telecom-Retention.git](https://github.com/your-username/ChurnGuard-Pro-Telecom-Retention.git)
+   git clone [https://github.com/mazenwahed0/ChurnGuard-Pro-Telecom-Retention.git](https://github.com/your-username/ChurnGuard-Pro-Telecom-Retention.git)
    cd ChurnGuard-Pro-Telecom-Retention
 
 2. Extract the Data:
