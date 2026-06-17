@@ -145,12 +145,12 @@ This project was developed as the Capstone Business Proposal (Final Project Assi
     * [**Devriendt, F., et al. (2018):** *Why you should stop predicting customer churn and start using uplift models.*](https://doi.org/10.1016/j.ins.2019.12.075) (Information Sciences, 480). Mathematical justification for targeted ROI interventions.
 
 * **Mathematical Optimization:**
-    11. **Nelder, J. A., & Mead, R. (1965):** *A simplex method for function minimization.* Applied for dynamic Out-Of-Fold (OOF) ensemble weight optimization.
-    12. **Youden, W. J. (1950):** *Index for rating diagnostic tests.* The mathematical basis for extracting the optimal probability threshold.
+    * **Nelder, J. A., & Mead, R. (1965):** *A simplex method for function minimization.* Applied for dynamic Out-Of-Fold (OOF) ensemble weight optimization.
+    * **Youden, W. J. (1950):** *Index for rating diagnostic tests.* The mathematical basis for extracting the optimal probability threshold.
 
 * **Strategic Frameworks:**
-    * Pareto Principle (80/20 Rule) applied to Customer Lifetime Value (LTV) concentration.
-    * Cost-Benefit Analysis (CBA) and Level Playing Field mathematical simulation for ROI validation.
+    * **Pareto Principle (80/20 Rule)** *applied to Customer Lifetime Value (LTV) concentration.*
+    * **Cost-Benefit Analysis (CBA) and Level Playing Field** *mathematical simulation for ROI validation.*
 
 
 
